@@ -1,4 +1,4 @@
-# 🏠 Bienvenido a **PuntoCheck**
+# Bienvenido a **PuntoCheck**
 
 **PuntoCheck** es una aplicación móvil desarrollada por estudiantes de **Ciencias de la Computación – UTPL**, bajo la metodología **Scrum**, para la empresa **Punto Pymes**.
 
@@ -12,7 +12,7 @@ Crear una solución tecnológica que automatice el registro de asistencia labora
 
 ---
 
-## 📱 Características principales
+## Características principales
 - Registro de usuario con foto y datos personales.  
 - Inicio de sesión seguro.  
 - Registro de asistencia con geolocalización y foto.  
@@ -23,6 +23,3 @@ Crear una solución tecnológica que automatice el registro de asistencia labora
 - Exportación de reportes y configuración avanzada.
 
 ---
-
-> 💬 *“PuntoCheck — Tecnología que valida tu puntualidad.”*  
-Desarrollado con ❤️ por el equipo **Punto Pymes**.
